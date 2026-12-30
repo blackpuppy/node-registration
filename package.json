@@ -13,8 +13,8 @@
   "license": "ISC",
   "dependencies": {
     "bluebird": "^3.5.3",
-    "knex": "^2.4.0",
-    "koa": "^2.7.0",
+    "knex": "^0.19.5",
+    "koa": "^3.1.2",
     "koa-body": "^4.1.0",
     "koa-logger": "^3.2.0",
     "koa-router": "^7.4.0",
